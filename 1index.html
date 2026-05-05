@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Al-Zahrani Resume</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="1cssweb.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <span class="navbar-brand">Abdullah Al-Zahrani</span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <h1>My Resume</h1>
+        <img src="me.jpg" alt="Abdullah Al-Zahrani Profile Photo" class="profile">
+        <p><b>Name:</b> Abdullah Moaid Al-Zahrani</p>
+        <p><b>Email:</b> daaab00@gmail.com</p>
+    </header>
+
+    <main>
+
+        <section aria-labelledby="objective-heading">
+            <h2 id="objective-heading">Objective</h2>
+            <p>
+                I aim to obtain a job opportunity at Aramco and develop my skills in Cybersecurity,
+                while contributing to protecting systems and data from cyber threats.
+            </p>
+        </section>
+
+        <section id="education" aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <ul>
+                <li>Bachelor in Cybersecurity - University of Jeddah (2022 - 2026)</li>
+                <li>Level 8 - Fourth Year Student</li>
+                <li>Relevant Courses: Network Security, Ethical Hacking, Cryptography</li>
+            </ul>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+
+            <!-- Project 1: Blood Sugar System -->
+            <div class="project">
+                <h3>Blood Sugar System For Diabetic</h3>
+                <p>
+                    A database system that connects patients, parents, and healthcare providers.
+                    The system uses sensors to continuously monitor blood sugar levels and stores
+                    data for real-time monitoring and historical analysis. Includes an alert system
+                    to notify parents of critical readings.
+                </p>
+                <a href="Database_project.pdf" target="_blank" aria-label="View Blood Sugar System project PDF">
+                    <i class="fa-solid fa-file-pdf"></i> View Project Report (PDF)
+                </a>
+            </div>
+
+            <!-- Project 2: AI Link Scanner -->
+            <div class="project">
+                <h3>AI Link Scanner</h3>
+                <p>
+                    A website that analyzes and scans links using Artificial Intelligence to detect whether
+                    they are safe or contain malware or security threats.
+                </p>
+                <a href="https://github.com/dabode2004-hub/dabode2004-hub" target="_blank" aria-label="View AI Link Scanner on GitHub">
+    <i class="fa-brands fa-github"></i> GitHub Repo
+</a>
+            </div>
+
+            <!-- Project 3: University Parking Management System -->
+            <div class="project">
+                <h3>University Parking Management System</h3>
+                <p>
+                    A website designed to manage university parking, helping students quickly find available
+                    parking spots and improve traffic flow inside campus.
+                </p>
+                <a href="#" aria-label="View Parking System demo">
+                    <i class="fa-solid fa-square-parking"></i> Project Demo (Available Upon Request)
+                </a>
+            </div>
+
+        </section>
+
+        <section id="certificates" aria-labelledby="certificates-heading">
+            <h2 id="certificates-heading">Certificates / Awards</h2>
+            <ul>
+                <li>CompTIA Security+ Certification (2024)</li>
+                <li>Dean's Honor List - University of Jeddah (2023)</li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+            <p>Follow me:</p>
+            <a href="https://twitter.com/CY_zhr" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile">
+                <i class="fa-brands fa-twitter"></i> Twitter
+            </a>
+            &nbsp;
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+            &nbsp;
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <i class="fa-brands fa-github"></i> GitHub
+            </a>
+
+            <form aria-label="Contact form">
+                <label for="name">Name:</label><br>
+                <input id="name" name="name" type="text" required><br>
+
+                <label for="email">Email:</label><br>
+                <input id="email" name="email" type="email" required><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" required></textarea><br>
+
+                <button type="submit" class="btn btn-primary">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Abdullah Moaid Al-Zahrani</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
